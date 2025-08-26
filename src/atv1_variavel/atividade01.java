@@ -1,4 +1,6 @@
-public class Main {
+package atv1_variavel;
+
+public class atividade01 {
 
 
         public static void main(String[] args) {

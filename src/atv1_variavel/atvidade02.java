@@ -1,3 +1,5 @@
+package atv1_variavel;
+
 public class atvidade02{
 
     public static void main(String[] args) {

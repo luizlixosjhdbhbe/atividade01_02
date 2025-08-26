@@ -1,0 +1,25 @@
+package atv2_condicoes;
+
+import java.util.Scanner;
+
+public class atividade7 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // 1. Pedir média final
+        System.out.print("Digite a média final do aluno: ");
+        double media = scanner.nextDouble();
+
+        // 2. Verificar situação do aluno
+        if (media >= 7) {
+            System.out.println("Aluno aprovado! Média: " + media);
+        } else if (media >= 5) {
+            System.out.println("Aluno em recuperação. Média: " + media);
+        } else {
+            System.out.println("Aluno reprovado. Média: " + media);
+        }
+
+        scanner.close();
+    }
+}
+
